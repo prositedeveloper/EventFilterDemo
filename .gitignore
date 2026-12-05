@@ -16,5 +16,6 @@ release/
 # IDE and OS files
 .vscode/
 .idea/
+.qtc_clangd/
 .DS_Store
 Thumbs.db
